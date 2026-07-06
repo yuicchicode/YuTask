@@ -1,0 +1,64 @@
+# CMake / build outputs
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Visual Studio / MSVC generated files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.tlog
+*.lastbuildstate
+
+# Compiler/linker outputs
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.lib
+*.exp
+*.manifest
+*.res
+*.pch
+*.log
+
+# Runtime data generated while testing builds
+build/data/
+build/Debug/data/
+build/Release/data/
+out/data/
+
+# Local environment/editor files
+.vscode/
+.idea/
+*.code-workspace
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
